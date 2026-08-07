@@ -68,3 +68,37 @@ Student-Companion/
 ├── .env
 └── requirements.txt           
 ```
+
+---
+
+## Setup
+ 
+**1. Clone and create a virtual environment**
+```bash
+git clone <repo-url>
+cd student-companion-rag
+python3 -m venv venv
+source venv/bin/activate
+```
+ 
+**2. Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+> Note: `sentence-transformers` pulls in PyTorch as a dependency — expect a sizeable first-time download (a few GB).
+ 
+**3. Add your Groq API key**
+ 
+Create a `.env` file in the project root:
+```
+GROQ_API_KEY=your_key_here
+```
+Get a free key at [console.groq.com](https://console.groq.com).
+ 
+**4. Run the app**
+```bash
+python -m streamlit run app.py
+```
+> Use `python -m streamlit run` rather than a bare `streamlit run` if you have multiple Python environments (e.g. Anaconda) installed — this avoids `PATH` conflicts pulling in the wrong interpreter.
+ 
+---
