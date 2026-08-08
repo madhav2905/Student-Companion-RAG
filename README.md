@@ -102,3 +102,17 @@ python -m streamlit run app.py
 > Use `python -m streamlit run` rather than a bare `streamlit run` if you have multiple Python environments (e.g. Anaconda) installed — this avoids `PATH` conflicts pulling in the wrong interpreter.
  
 ---
+
+## Screenshots
+
+<img width="1512" height="909" alt="Screenshot 2026-08-09 at 1 13 03 AM" src="https://github.com/user-attachments/assets/8285a094-5473-4030-995e-c10b7a89ee59" />
+<img width="1511" height="908" alt="Screenshot 2026-08-09 at 1 14 12 AM" src="https://github.com/user-attachments/assets/4ef65c96-3903-4f44-9fc6-4bd6e8b1fb11" />
+<img width="1512" height="908" alt="Screenshot 2026-08-09 at 1 27 05 AM" src="https://github.com/user-attachments/assets/39309b3b-2513-43a1-a1c2-218879923ebc" />
+<img width="1512" height="906" alt="Screenshot 2026-08-09 at 1 27 16 AM" src="https://github.com/user-attachments/assets/24b38c3e-f224-42b5-aad1-36205d21f729" />
+<img width="1512" height="907" alt="Screenshot 2026-08-09 at 1 28 47 AM" src="https://github.com/user-attachments/assets/ea9da440-0cd7-4960-929a-4da0ca50a54c" />
+<img width="1512" height="909" alt="Screenshot 2026-08-09 at 1 35 51 AM" src="https://github.com/user-attachments/assets/dd8610f9-157d-467d-b883-1b2ffbf90065" />
+
+---
+
+## Contributing
+Contributions are welcome! Feel free to open an issue or submit a pull request for new feature ideas or optimizations.
